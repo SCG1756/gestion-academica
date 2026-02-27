@@ -1,7 +1,7 @@
 markdown
-# 🎓 Gestión Académica
+# Gestión Académica
 
-## 🚀 Cómo ejecutar el proyecto
+## Cómo ejecutar el proyecto
 
 1. Instalar dependencias:
 ```bash
